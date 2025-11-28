@@ -1,0 +1,38 @@
+body{
+    background-image: url(./picccc.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 937px;
+}
+#cake{
+    width: 300px;
+    border-radius: 5%;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 220px;
+}
+.wish{
+    background-color: bisque;
+    text-align: center;
+    border-radius: 3%;
+    padding: 100px;
+   margin-left: 15px;
+}
+h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: blueviolet;
+}
+p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+}
+h3{
+    margin-top: 60px;
+    padding-top: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
